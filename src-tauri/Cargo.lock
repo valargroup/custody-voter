@@ -1202,7 +1202,7 @@ dependencies = [
 
 [[package]]
 name = "custody-voter"
-version = "1.0.4"
+version = "1.1.0"
 dependencies = [
  "age",
  "base64 0.22.1",
